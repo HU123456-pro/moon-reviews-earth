@@ -1,9 +1,10 @@
 // One Line: The Moon's Review of Earth — make.fun entry.
 // Writes this entry's text to /output/entry.txt.
-// Craft note:
+// Craft note (revision):
 // The joke is scale: four billion years of tides against one species arguing
 // with a phone-sized rectangle, and the flat 3-star rating keeps the Moon
-// unimpressed rather than poetic.
+// unimpressed rather than poetic. Kept "smaller" over "tiny" so the Moon's
+// vantage point, not the phone, does the diminishing.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
